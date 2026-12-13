@@ -1,4 +1,4 @@
-.outer {
+.container {
     border: 2px solid black;
     padding: 5px;
     height: 180px;
@@ -15,7 +15,7 @@ span {
     color: red;
 }
 
-.inner1 {
+.nav1 a {
     display: inline-block;
     background-color: lightblue;
     color: darkblue;
@@ -24,7 +24,7 @@ span {
     text-decoration: none;
 }
 
-.inner2{
+.nav2 a {
     display: inline-block;
     background-color: lightgreen;
     color: darkgreen;
@@ -33,6 +33,6 @@ span {
     text-decoration: none;
 }
 
-.inner3 {
+.nav2 {
     margin-top: 8px;
 }
