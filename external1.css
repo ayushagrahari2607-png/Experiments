@@ -1,0 +1,38 @@
+.outer {
+    border: 2px solid black;
+    padding: 5px;
+    height: 180px;
+}
+
+.header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+span {
+    color: red;
+}
+
+.inner1 {
+    display: inline-block;
+    background-color: lightblue;
+    color: darkblue;
+    padding: 10px 5px;
+    margin-right: 8px;
+    text-decoration: none;
+}
+
+.inner2{
+    display: inline-block;
+    background-color: lightgreen;
+    color: darkgreen;
+    padding: 10px 5px;
+    margin-right: 5px;
+    text-decoration: none;
+}
+
+.inner3 {
+    margin-top: 8px;
+}
